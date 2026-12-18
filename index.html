@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Cihuy Timepieces — Private Luxury Watch Boutique &amp; Horology
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- 5. PROMO BAR -->
+    <div class="promo-bar py-2">
+      <div class="container">
+        <div
+          class="d-flex flex-wrap align-items-center justify-content-center gap-2 text-center"
+        >
+          <span class="promo-badge">PROMO</span>
+          <span
+            >Inspeksi autentisitas menyeluruh, kemasan travel safe eksklusif,
+            &amp; pengiriman berasuransi penuh ke seluruh Indonesia.</span
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. STICKY NAVBAR -->
+    <header class="sticky-top boutique-navbar">
+      <nav class="navbar navbar-expand-lg py-3" aria-label="Navigasi Utama">
+        <div class="container">
+          <a class="boutique-brand" href="#">Cihuy Timepieces</a>
+
+          <div class="d-flex align-items-center gap-2 d-lg-none">
+            <button
+              class="btn-cart-boutique"
+              type="button"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#cartOffcanvas"
+              aria-controls="cartOffcanvas"
+              id="cartBtnMobile"
+            >
+              <i class="bi bi-bag" aria-hidden="true"></i>
+              <span class="cart-count-badge" id="cartCountMobile">0</span>
+            </button>
+            <button
+              class="navbar-toggler border-0 shadow-none"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#boutiqueNav"
+              aria-controls="boutiqueNav"
+              aria-expanded="false"
+              aria-label="Buka navigasi"
+            >
+              <i class="bi bi-list fs-3 text-dark" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <div class="collapse navbar-collapse" id="boutiqueNav">
+            <ul class="navbar-nav mx-auto gap-lg-4 my-3 my-lg-0">
+              <li class="nav-item">
+                <a class="nav-link boutique-nav-link" href="#katalog"
+                  >Koleksi</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link boutique-nav-link" href="#horology-world"
+                  >Horologi</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link boutique-nav-link" href="#promo-info"
+                  >Promo &amp; Layanan</a
+                >
+              </li>
+            </ul>
+
+            <div class="d-flex align-items-center gap-3">
+              <span class="nav-counter-pill tabular-nums" id="productCount"
+                >9 Koleksi</span
+              >
+              <button
+                class="btn-cart-boutique d-none d-lg-inline-flex"
+                type="button"
+                id="cartBtn"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#cartOffcanvas"
+                aria-controls="cartOffcanvas"
+              >
+                <i class="bi bi-bag" aria-hidden="true"></i>
+                <span>Keranjang</span>
+                <span class="cart-count-badge tabular-nums" id="cartCount"
+                  >0</span
+                >
+              </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- 7. HERO SECTION -->
+      <section class="mesh-dark-hero hero-section text-white">
+        <div class="container position-relative" style="z-index: 2">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <span class="gold-rule"></span>
+                <span class="eyebrow-label" style="color: var(--champagne-gold)"
+                  >PRIVATE WATCH CATALOG</span
+                >
+              </div>
+              <h1 class="hero-title mb-4">
+                Presisi Mekanis &amp; Koleksi Ikonik Horologi Dunia
+              </h1>
+              <p
+                class="mb-4 pb-2"
+                style="
+                  color: rgba(245, 242, 235, 0.85);
+                  font-size: 1.05rem;
+                  line-height: 1.75;
+                  max-width: 52ch;
+                "
+              >
+                Kurasi arloji mekanis prestisius dari maison ternama Swiss dan
+                Jerman, dikurasi khusus untuk kolektor yang menghargai keahlian
+                kaliber dan warisan desain abadi.
+              </p>
+              <div class="d-flex flex-wrap align-items-center gap-3">
+                <a href="#katalog" class="btn btn-luxury-gold"
+                  >Jelajahi Koleksi</a
+                >
+                <a
+                  href="#horology-world"
+                  class="btn btn-outline-light rounded-0 px-4 py-3 text-uppercase"
+                  style="
+                    font-size: 0.78rem;
+                    letter-spacing: 0.14em;
+                    border-color: rgba(245, 242, 235, 0.35);
+                  "
+                  >Dunia Horologi</a
+                >
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="hero-frame">
+                <img
+                  src="assets/images/hero/hero.jpg"
+                  alt="Koleksi arloji mekanis mewah Cihuy Timepieces"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. FEATURED LUXURY WATCH BRANDS -->
+      <section class="brands-strip py-4" aria-label="Rumah Horologi Terkurasi">
+        <div class="container">
+          <div class="row align-items-center text-center g-2">
+            <div class="col-12 col-lg-2 text-lg-start mb-2 mb-lg-0">
+              <span class="eyebrow-label" style="color: var(--ink-secondary)"
+                >Maison Pilihan</span
+              >
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <div class="brand-item">Rolex</div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <div class="brand-item">Patek Philippe</div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <div class="brand-item">Richard Mille</div>
+            </div>
+            <div class="col-6 col-md-6 col-lg-2">
+              <div class="brand-item">Audemars Piguet</div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-2">
+              <div class="brand-item">A. Lange &amp; Söhne</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. THE WORLD OF HOROLOGY — EDITORIAL STORYTELLING -->
+      <section id="horology-world">
+        <!-- Intro Header on Warm Ivory -->
+        <div class="py-5" style="background-color: var(--warm-ivory)">
+          <div class="container py-3">
+            <div class="row justify-content-center text-center">
+              <div class="col-lg-8">
+                <span
+                  class="eyebrow-label d-block mb-2"
+                  style="color: var(--deep-blue)"
+                  >Editorial Horology</span
+                >
+                <h2
+                  class="display-5 fw-medium mb-3"
+                  style="color: var(--midnight-navy)"
+                >
+                  The World of Horology
+                </h2>
+                <span class="gold-rule mb-3"></span>
+                <p
+                  class="mb-0"
+                  style="color: var(--ink-secondary); line-height: 1.75"
+                >
+                  Lebih dari sekadar penunjuk waktu, setiap arloji mekanis
+                  adalah perpaduan antara rekayasa mikro, seni dekorasi tangan,
+                  dan sejarah budaya yang melintasi generasi.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Theme A: The Art of Watchmaking (Dark Navy Mesh) -->
+        <div class="mesh-dark-section text-white py-5">
+          <div class="container py-4">
+            <div class="row align-items-center g-5">
+              <div class="col-lg-6">
+                <div class="editorial-media-frame">
+                  <img
+                    src="assets/images/editorial/caliber.jpg"
+                    alt="Detail makro kaliber mekanis dengan roda gigi dan balance wheel"
+                  />
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <span
+                  class="eyebrow-label d-block mb-2"
+                  style="color: var(--champagne-gold)"
+                  >01 — Mekanika &amp; Kaliber</span
+                >
+                <h3 class="h1 fw-medium mb-3 text-white">
+                  The Art of Watchmaking
+                </h3>
+                <span class="gold-rule mb-4"></span>
+                <p
+                  class="mb-3"
+                  style="color: rgba(245, 242, 235, 0.86); line-height: 1.8"
+                >
+                  Di balik setiap dial ikonik berdetak ratusan komponen
+                  mikroskopis yang dirakit dengan ketelitian tinggi. Roda gigi
+                  yang saling bertaut, <em>balance wheel</em> yang berosilasi
+                  konstan, dan <em>escapement</em> menjadi jantung mekanis yang
+                  menjaga presisi tanpa bergantung pada sirkuit elektronik.
+                </p>
+                <p
+                  class="mb-0"
+                  style="color: rgba(245, 242, 235, 0.78); line-height: 1.8"
+                >
+                  Komplikasi mekanis—mulai dari kronograf kolom roda hingga
+                  tourbillon—mencerminkan dedikasi para perajin horologi dalam
+                  menyempurnakan <em>Côtes de Genève</em>, sudut bevel yang
+                  dipoles tangan, dan arsitektur kaliber yang abadi.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Theme B: Heritage & Legacy (Warm Ivory) -->
+        <div class="py-5" style="background-color: var(--warm-ivory)">
+          <div class="container py-4">
+            <div class="row align-items-center g-5 flex-lg-row-reverse">
+              <div class="col-lg-6">
+                <div class="editorial-media-frame-light">
+                  <img
+                    src="assets/images/editorial/heritage.jpg"
+                    alt="Arloji klasik bersama gulungan kulit dan kaca pembesar pembuat jam"
+                  />
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <span
+                  class="eyebrow-label d-block mb-2"
+                  style="color: var(--deep-blue)"
+                  >02 — Warisan Maison</span
+                >
+                <h3
+                  class="h1 fw-medium mb-3"
+                  style="color: var(--midnight-navy)"
+                >
+                  Heritage &amp; Legacy
+                </h3>
+                <span class="gold-rule mb-4"></span>
+                <p
+                  class="mb-3"
+                  style="color: var(--charcoal); line-height: 1.8"
+                >
+                  Rumah horologi seperti <strong>Rolex</strong>,
+                  <strong>Patek Philippe</strong>,
+                  <strong>Audemars Piguet</strong>, dan
+                  <strong>Richard Mille</strong> membentuk evolusi desain jam
+                  tangan modern—dari ketangguhan <em>Oyster case</em> dan bezel
+                  oktagonal terintegrasi hingga material komposit ruang angkasa.
+                </p>
+                <p
+                  class="mb-0"
+                  style="color: var(--ink-secondary); line-height: 1.8"
+                >
+                  Setiap bahasa desain lahir dari inovasi teknis yang nyata,
+                  menciptakan estetika yang tetap relevan lintas dekade dan
+                  menjadi tolok ukur kolektibilitas global.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Theme C: Beyond Timekeeping (Dark Navy Mesh) -->
+        <div class="mesh-dark-section text-white py-5">
+          <div class="container py-4">
+            <div class="row align-items-center g-5">
+              <div class="col-lg-6">
+                <div class="editorial-media-frame">
+                  <img
+                    src="assets/images/editorial/tourbillon.jpg"
+                    alt="Tampilan skeletonized tourbillon dengan jembatan titanium"
+                  />
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <span
+                  class="eyebrow-label d-block mb-2"
+                  style="color: var(--champagne-gold)"
+                  >03 — Nilai Kolektibilitas</span
+                >
+                <h3 class="h1 fw-medium mb-3 text-white">Beyond Timekeeping</h3>
+                <span class="gold-rule mb-4"></span>
+                <p
+                  class="mb-3"
+                  style="color: rgba(245, 242, 235, 0.86); line-height: 1.8"
+                >
+                  Arloji mewah melampaui fungsi pengukur detik; ia adalah karya
+                  seni mekanis yang dapat dikenakan di pergelangan tangan.
+                  Penggunaan material distingtif seperti platinum 950, titanium
+                  grade 5, dan keramik berteknologi tinggi berpadu dengan
+                  penyelesaian akhir yang nyaris tak tertandingi.
+                </p>
+                <p
+                  class="mb-0"
+                  style="color: rgba(245, 242, 235, 0.78); line-height: 1.8"
+                >
+                  Bagi seorang kolektor, setiap referensi menyimpan narasi
+                  sejarah, kelangkaan produksi, dan ekspresi selera personal
+                  yang diwariskan.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10 & 11. PRODUCT CATALOG & FILTER (#katalog) -->
+      <section
+        id="katalog"
+        class="py-5"
+        style="background-color: var(--warm-ivory)"
+      >
+        <div class="container py-4">
+          <div class="row align-items-end mb-4">
+            <div class="col-lg-7">
+              <span
+                class="eyebrow-label d-block mb-2"
+                style="color: var(--deep-blue)"
+                >Kurasi Privat</span
+              >
+              <h2
+                class="display-6 fw-medium mb-2"
+                style="color: var(--midnight-navy)"
+              >
+                Katalog Koleksi Arloji
+              </h2>
+              <p class="mb-0" style="color: var(--ink-secondary)">
+                Telusuri koleksi terkurasi berdasarkan kategori komplikasi,
+                pencarian referensi, atau urutan harga.
+              </p>
+            </div>
+          </div>
+
+          <!-- Filter Toolbar -->
+          <div class="filter-toolbar mb-5">
+            <div class="row g-3 align-items-center">
+              <div class="col-12 col-lg-5">
+                <div class="input-group">
+                  <span
+                    class="input-group-text bg-white border-end-0"
+                    style="
+                      border-color: var(--subtle-border);
+                      border-radius: 2px 0 0 2px;
+                    "
+                  >
+                    <i
+                      class="bi bi-search"
+                      style="color: var(--ink-secondary)"
+                      aria-hidden="true"
+                    ></i>
+                  </span>
+                  <input
+                    type="text"
+                    class="form-control luxury-input border-start-0 border-end-0"
+                    id="searchInput"
+                    placeholder="Cari merek, model, atau referensi..."
+                    aria-label="Cari arloji"
+                  />
+                  <button
+                    class="btn btn-outline-secondary border-start-0 bg-white"
+                    type="button"
+                    id="clearSearchBtn"
+                    aria-label="Hapus pencarian"
+                    style="
+                      border-color: var(--subtle-border);
+                      border-radius: 0 2px 2px 0;
+                      color: var(--ink-secondary);
+                    "
+                  >
+                    <i class="bi bi-x-lg" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-4">
+                <select
+                  class="form-select luxury-select"
+                  id="categoryFilter"
+                  aria-label="Filter kategori"
+                >
+                  <option value="Semua Kategori">Semua Kategori</option>
+                  <option value="Dress Watch">Dress Watch</option>
+                  <option value="Sports &amp; Diver">Sports &amp; Diver</option>
+                  <option value="Complications &amp; RM">
+                    Complications &amp; RM
+                  </option>
+                  <option value="Chronograph">Chronograph</option>
+                  <option value="GMT &amp; Travel">GMT &amp; Travel</option>
+                </select>
+              </div>
+              <div class="col-12 col-md-6 col-lg-3">
+                <select
+                  class="form-select luxury-select"
+                  id="sortSelect"
+                  aria-label="Urutkan koleksi"
+                >
+                  <option value="Default">Default</option>
+                  <option value="Harga: Murah ke Mahal">
+                    Harga: Murah ke Mahal
+                  </option>
+                  <option value="Harga: Mahal ke Murah">
+                    Harga: Mahal ke Murah
+                  </option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Grid -->
+          <div class="row g-4" id="productGrid"></div>
+
+          <!-- 12. EMPTY STATE -->
+          <div
+            id="emptyState"
+            class="text-center py-5 my-4 bg-white border d-none"
+            style="
+              border-color: var(--subtle-border) !important;
+              border-radius: 2px;
+            "
+          >
+            <div class="py-4 px-3">
+              <i
+                class="bi bi-watch d-block mb-3"
+                style="font-size: 2.75rem; color: var(--champagne-gold)"
+                aria-hidden="true"
+              ></i>
+              <h3 class="h3 fw-medium mb-2" style="color: var(--midnight-navy)">
+                Arloji Tidak Ditemukan
+              </h3>
+              <p
+                class="mb-4 mx-auto"
+                style="color: var(--ink-secondary); max-width: 44ch"
+              >
+                Tidak ada koleksi yang sesuai dengan kata kunci atau kategori
+                pilihan Anda saat ini.
+              </p>
+              <button
+                type="button"
+                class="btn btn-luxury-navy"
+                id="resetAllBtn"
+              >
+                Atur Ulang Filter
+              </button>
+            </div>
+          </div>
+
+          <!-- 13. PAGINATION -->
+          <div
+            class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3 mt-5 pt-3 border-top"
+            style="border-color: var(--subtle-border) !important"
+          >
+            <p
+              class="mb-0 small tabular-nums"
+              id="pageStatus"
+              style="color: var(--ink-secondary)"
+            >
+              Menampilkan 1–6 dari 9 koleksi
+            </p>
+            <nav aria-label="Navigasi halaman katalog">
+              <ul
+                class="pagination luxury-pagination mb-0"
+                id="pagination"
+              ></ul>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <!-- 16. PROMO & SERVICES SECTION (#promo-info) -->
+      <section id="promo-info" class="mesh-dark-section text-white py-5">
+        <div class="container py-4">
+          <div class="row align-items-end mb-5">
+            <div class="col-lg-8">
+              <span
+                class="eyebrow-label d-block mb-2"
+                style="color: var(--champagne-gold)"
+                >Layanan &amp; Standar Butik</span
+              >
+              <h2 class="display-6 fw-medium mb-2 text-white">
+                Promo &amp; Layanan Privat Kolektor
+              </h2>
+              <p class="mb-0" style="color: rgba(245, 242, 235, 0.8)">
+                Setiap transaksi disertai protokol penanganan arloji berstandar
+                tinggi demi ketenangan Anda.
+              </p>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="service-card">
+                <i
+                  class="bi bi-shield-check fs-3 d-block mb-3"
+                  style="color: var(--champagne-gold)"
+                  aria-hidden="true"
+                ></i>
+                <h3 class="h4 text-white mb-2">Inspeksi Autentisitas</h3>
+                <p
+                  class="mb-0 small"
+                  style="color: rgba(245, 242, 235, 0.8); line-height: 1.7"
+                >
+                  Pemeriksaan fisik, nomor seri, dan fungsi mekanis dilakukan
+                  secara teliti sebelum arloji diserahkan kepada kolektor.
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="service-card">
+                <i
+                  class="bi bi-box-seam fs-3 d-block mb-3"
+                  style="color: var(--champagne-gold)"
+                  aria-hidden="true"
+                ></i>
+                <h3 class="h4 text-white mb-2">Kemasan Travel Safe</h3>
+                <p
+                  class="mb-0 small"
+                  style="color: rgba(245, 242, 235, 0.8); line-height: 1.7"
+                >
+                  Setiap pengiriman dilengkapi kotak pelindung travel safe
+                  berperedam benturan untuk menjaga kondisi case dan kaliber.
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="service-card">
+                <i
+                  class="bi bi-truck fs-3 d-block mb-3"
+                  style="color: var(--champagne-gold)"
+                  aria-hidden="true"
+                ></i>
+                <h3 class="h4 text-white mb-2">Pengiriman Berasuransi</h3>
+                <p
+                  class="mb-0 small"
+                  style="color: rgba(245, 242, 235, 0.8); line-height: 1.7"
+                >
+                  Logistik khusus bernilai tinggi dengan perlindungan asuransi
+                  penuh hingga arloji tiba di tangan Anda.
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="service-card">
+                <i
+                  class="bi bi-chat-square-text fs-3 d-block mb-3"
+                  style="color: var(--champagne-gold)"
+                  aria-hidden="true"
+                ></i>
+                <h3 class="h4 text-white mb-2">Konsultasi Privat</h3>
+                <p
+                  class="mb-0 small"
+                  style="color: rgba(245, 242, 235, 0.8); line-height: 1.7"
+                >
+                  Pendampingan spesialis untuk membantu Anda memilih referensi,
+                  ukuran lug-to-lug, serta perawatan arloji mekanis.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer
+      class="py-5"
+      style="
+        background-color: #070f1a;
+        color: rgba(245, 242, 235, 0.78);
+        border-top: 1px solid rgba(185, 154, 98, 0.22);
+      "
+    >
+      <div class="container">
+        <div class="row align-items-center justify-content-between g-3">
+          <div class="col-md-6">
+            <div class="boutique-serif fs-4 text-white mb-1">
+              Cihuy Timepieces
+            </div>
+            <p class="small mb-0" style="color: rgba(245, 242, 235, 0.65)">
+              Private Luxury Watch Curator — Contemporary Horology Boutique.
+            </p>
+          </div>
+          <div class="col-md-6 text-md-end small">
+            <a
+              href="#katalog"
+              class="text-decoration-none me-3"
+              style="color: var(--champagne-gold)"
+              >Koleksi</a
+            >
+            <a
+              href="#horology-world"
+              class="text-decoration-none me-3"
+              style="color: var(--champagne-gold)"
+              >Horologi</a
+            >
+            <a
+              href="#promo-info"
+              class="text-decoration-none"
+              style="color: var(--champagne-gold)"
+              >Promo &amp; Layanan</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- 14. PRODUCT DETAIL MODAL (#detailModal) -->
+    <div
+      class="modal fade"
+      id="detailModal"
+      tabindex="-1"
+      aria-labelledby="modalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div
+            class="modal-header border-bottom px-4 py-3"
+            style="border-color: var(--subtle-border) !important"
+          >
+            <div>
+              <span class="watch-category-badge mb-1" id="modalCategory"
+                >Kategori</span
+              >
+              <h2
+                class="modal-title h4 fw-semibold mb-0"
+                id="modalTitle"
+                style="color: var(--midnight-navy)"
+              >
+                Detail Arloji
+              </h2>
+            </div>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Tutup"
+            ></button>
+          </div>
+          <div class="modal-body p-4">
+            <div class="row g-4 align-items-center">
+              <div class="col-md-6">
+                <div
+                  class="border"
+                  style="border-color: var(--subtle-border) !important"
+                >
+                  <img
+                    id="modalImage"
+                    src
+                    alt="Preview arloji"
+                    class="w-100 d-block"
+                    style="aspect-ratio: 4/3; object-fit: cover"
+                  />
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="watch-price tabular-nums mb-2" id="modalPrice">
+                  Rp 0
+                </div>
+                <p
+                  class="small fw-medium mb-3"
+                  id="modalStock"
+                  style="color: var(--deep-blue)"
+                >
+                  Tersedia: 1 Unit
+                </p>
+                <p
+                  class="mb-4"
+                  id="modalDescription"
+                  style="color: var(--ink-secondary); line-height: 1.7"
+                ></p>
+
+                <div class="mb-4">
+                  <label
+                    for="modalQtySelect"
+                    class="form-label eyebrow-label"
+                    style="color: var(--charcoal)"
+                    >Jumlah Unit</label
+                  >
+                  <select
+                    class="form-select luxury-select w-auto"
+                    id="modalQtySelect"
+                  ></select>
+                </div>
+
+                <div class="d-grid gap-2 d-sm-flex">
+                  <button
+                    type="button"
+                    class="btn btn-luxury-navy flex-fill"
+                    id="modalAddCartBtn"
+                  >
+                    Tambah ke Keranjang
+                  </button>
+                  <button
+                    type="button"
+                    class="btn btn-luxury-gold flex-fill"
+                    id="modalBuyNowBtn"
+                  >
+                    Beli Sekarang
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 15. SHOPPING CART OFFCANVAS (#cartOffcanvas) -->
+    <div
+      class="offcanvas offcanvas-end"
+      tabindex="-1"
+      id="cartOffcanvas"
+      aria-labelledby="cartOffcanvasLabel"
+    >
+      <div
+        class="offcanvas-header border-bottom px-4 py-3"
+        style="border-color: var(--subtle-border) !important"
+      >
+        <div>
+          <span class="eyebrow-label d-block" style="color: var(--deep-blue)"
+            >Private Bag</span
+          >
+          <h2
+            class="offcanvas-title h4 fw-semibold mb-0"
+            id="cartOffcanvasLabel"
+            style="color: var(--midnight-navy)"
+          >
+            Keranjang Koleksi
+          </h2>
+        </div>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          aria-label="Tutup keranjang"
+        ></button>
+      </div>
+      <div class="offcanvas-body d-flex flex-column p-4">
+        <div id="cartItemsContainer" class="flex-grow-1 overflow-auto"></div>
+
+        <div
+          class="border-top pt-3 mt-3"
+          style="border-color: var(--subtle-border) !important"
+        >
+          <div class="d-flex justify-content-between align-items-baseline mb-3">
+            <span class="eyebrow-label" style="color: var(--ink-secondary)"
+              >Total Estimasi</span
+            >
+            <span class="watch-price tabular-nums" id="cartTotal">Rp 0</span>
+          </div>
+          <button
+            type="button"
+            class="btn btn-luxury-navy w-100 py-3"
+            id="checkoutBtn"
+          >
+            Beli Sekarang
+          </button>
+          <div
+            id="checkoutFeedback"
+            class="alert alert-success mt-3 mb-0 py-2 small d-none"
+            role="status"
+          >
+            Permintaan akuisisi Anda telah dicatat. Tim konsultasi privat Cihuy
+            Timepieces akan segera menghubungi Anda.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
